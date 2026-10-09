@@ -3,6 +3,7 @@
 # Features
 
 * JWT-based user authentication with refresh and access tokens
+* Reset Password (OTP Verification using Redis TTL)
 * Secure password hashing using bcrypt
 * Protected routes
 * Rate limiting for authentication endpoints
