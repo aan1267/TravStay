@@ -43,7 +43,7 @@ const jwtLogin = async (req, res) => {
         return res.status(422).json({ error: "Invalid details" });
       } else {
         const accessToken = user.generateAccessToken();
-        
+        const refreshToken = user.generateRefreshToken();
 
         // refreshToken save to db
         user.refreshToken = refreshToken;
